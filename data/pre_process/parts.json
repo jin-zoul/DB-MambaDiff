@@ -1,0 +1,32 @@
+[
+  {
+    "name": "houston_size301111_div1_ori.pth",
+    "parts": 10,
+    "bytes": 218586704,
+    "sha256": "ae0451524a7e825e67ab0339423ab93376c507b69972802b6ba4e50654305e1e"
+  },
+  {
+    "name": "huzhou_size301111_div1_remove8_rmwater.pth",
+    "parts": 43,
+    "bytes": 1014624329,
+    "sha256": "9a18dc0f42c652c2f69deebe964eb3fab114a82952a9eb022966854e5af3e83b"
+  },
+  {
+    "name": "indian_size301111_div5_ori.pth",
+    "parts": 7,
+    "bytes": 149234325,
+    "sha256": "70b62a57b5c6a7df9db8cae39883e81717b9ecd5f037145e7a4e523c7f179137"
+  },
+  {
+    "name": "pavia_size301111_div1_ori.pth",
+    "parts": 26,
+    "bytes": 623797642,
+    "sha256": "cb33cff55d50596f3edeaeec087d5dc5dce5591a495b6462610e094a39d03e62"
+  },
+  {
+    "name": "salinas_size301111_div1_ori.pth",
+    "parts": 33,
+    "bytes": 788145696,
+    "sha256": "f6dc1fffa071f386f8786e1297a603ce58f668c4fc6d8769139241772f1dcbea"
+  }
+]
